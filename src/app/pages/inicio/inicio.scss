@@ -1,0 +1,84 @@
+@use '../../../styles/variables' as v;
+
+.hero {
+  display: grid;
+  overflow: hidden;
+  border: 1px solid v.$color-border;
+  background: v.$color-surface;
+}
+
+.hero__content {
+  padding: v.$space-lg v.$space-md;
+}
+
+.hero__eyebrow {
+  margin: 0 0 v.$space-lg;
+  color: v.$color-leather;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.hero__title {
+  margin: 0 0 v.$space-lg;
+  color: v.$color-primary;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: normal;
+}
+
+.hero__accent {
+  display: block;
+  font-style: italic;
+}
+
+.hero__description {
+  max-width: 43ch;
+  margin: 0 0 v.$space-lg;
+  color: v.$color-muted;
+  font-size: 0.9375rem;
+}
+
+.hero__note {
+  margin: v.$space-md 0 0;
+  color: v.$color-muted;
+  font-size: 0.75rem;
+}
+
+.hero__figure {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  margin: 0;
+  background: v.$color-primary-dark;
+}
+
+.hero__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 16rem;
+  max-height: 35rem;
+  object-fit: cover;
+}
+
+.hero__caption {
+  margin-top: auto;
+  padding: v.$space-md;
+  color: v.$color-on-primary;
+  font-size: 0.6875rem;
+}
+
+.hero__credit {
+  color: inherit;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .hero__content {
+    padding: v.$space-xl v.$space-lg;
+  }
+}
