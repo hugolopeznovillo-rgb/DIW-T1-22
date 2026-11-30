@@ -11,3 +11,31 @@
     <figcaption class="hero__caption">El legado de una época · Fotografía: <a class="hero__credit" href="https://commons.wikimedia.org/wiki/File:1955_Mercedes-Benz_300SL.jpg">MrWalkr</a> · <a class="hero__credit" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
   </figure>
 </section>
+
+<section class="featured" aria-labelledby="destacados-titulo">
+  <div class="featured__heading">
+    <div>
+      <p class="featured__eyebrow">Diseño que perdura</p>
+      <h2 class="featured__title" id="destacados-titulo">Vehículos destacados</h2>
+    </div>
+    <p class="featured__intro">Tres formas de entender una misma pasión.</p>
+  </div>
+  <p class="featured__notice">Selección de demostración con valores técnicos orientativos. No representa inscripciones confirmadas.</p>
+  <div aria-live="polite" aria-atomic="true">
+    @if (destacados$ | async; as estado) {
+      @if (estado.cargando) {
+        <p class="featured__status" role="status">Cargando vehículos destacados…</p>
+      } @else if (estado.error) {
+        <p class="featured__status" role="status">No se han podido cargar los vehículos. Inténtalo de nuevo recargando la página.</p>
+      } @else if (estado.vehiculos.length === 0) {
+        <p class="featured__status">Todavía no hay vehículos destacados.</p>
+      } @else {
+        <div class="featured__grid">
+          @for (vehiculo of estado.vehiculos; track vehiculo.id) {
+            <app-vehicle-card [vehiculo]="vehiculo" />
+          }
+        </div>
+      }
+    }
+  </div>
+</section>

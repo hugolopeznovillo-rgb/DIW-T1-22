@@ -1,0 +1,19 @@
+@use '../../../styles/variables' as v;
+
+:host {
+  display: block;
+  min-width: 0;
+}
+
+.card__credit {
+  margin: v.$space-md 0 0;
+  padding-top: v.$space-sm;
+  border-top: 1px solid v.$color-border;
+  color: v.$color-muted;
+  font-size: 0.6875rem;
+}
+
+.card__credit-link {
+  color: inherit;
+  text-underline-offset: 0.15em;
+}
