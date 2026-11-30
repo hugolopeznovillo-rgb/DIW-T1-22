@@ -4,15 +4,39 @@
   display: flex;
   flex-direction: column;
   gap: v.$space-md;
-  padding: v.$space-md;
-  border-bottom: 1px solid v.$color-chrome;
+  padding: v.$space-md max(v.$space-md, calc((100% - v.$content-width) / 2 + v.$space-md));
+  border-bottom: 1px solid v.$color-border;
+  background: v.$color-surface;
 }
 
 .header__brand {
+  display: flex;
+  align-items: center;
+  gap: v.$space-sm;
   font-family: v.$font-heading;
   font-size: 1.5rem;
   font-weight: bold;
   text-decoration: none;
+}
+
+.header__emblem {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  flex-shrink: 0;
+  border: 1px solid v.$color-primary;
+  border-radius: 50%;
+  font-size: 1rem;
+  letter-spacing: -0.08em;
+}
+
+.header__subtitle {
+  display: block;
+  color: v.$color-muted;
+  font: 0.625rem v.$font-body;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
 }
 
 .header__nav {
@@ -24,6 +48,7 @@
 .header__link {
   padding-block: v.$space-sm;
   text-decoration: none;
+  font-size: 0.875rem;
 }
 
 .header__link:hover,

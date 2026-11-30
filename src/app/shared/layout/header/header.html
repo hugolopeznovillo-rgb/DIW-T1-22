@@ -1,5 +1,8 @@
 <header class="header">
-  <a class="header__brand" routerLink="/">Classic Motor Club</a>
+  <a class="header__brand" routerLink="/" aria-label="Classic Motor Club, inicio">
+    <span class="header__emblem" aria-hidden="true">CM</span>
+    <span class="header__wordmark">Classic Motor <span class="header__subtitle">Club de automóviles históricos</span></span>
+  </a>
   <nav class="header__nav" aria-label="Navegación principal">
     <a class="header__link" routerLink="/" routerLinkActive="header__link--active" [routerLinkActiveOptions]="{ exact: true }" ariaCurrentWhenActive="page">Inicio</a>
     <a class="header__link" routerLink="/catalogo" routerLinkActive="header__link--active" ariaCurrentWhenActive="page">Catálogo</a>
