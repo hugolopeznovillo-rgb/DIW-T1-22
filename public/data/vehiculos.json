@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "id": "jaguar-e-type",
+    "nombre": "Jaguar E-Type Roadster",
+    "anio": 1961,
+    "categoria": "Deportivo",
+    "potencia": 265,
+    "historial": "Ejemplar de demostración para representar los deportivos británicos de los años sesenta. No corresponde a una inscripción real.",
+    "destacado": true,
+    "imagen": "images/jaguar-e-type.jpg",
+    "alt": "Jaguar E-Type Roadster rojo con capota negra visto de frente en una exposición",
+    "autorImagen": "Calreyn88",
+    "fuenteImagen": "https://commons.wikimedia.org/wiki/File:Jaguar_E-Type_Roadster_1961.jpg",
+    "licenciaImagen": "CC0 1.0",
+    "enlaceLicencia": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "id": "mercedes-300-sl",
+    "nombre": "Mercedes-Benz 300 SL",
+    "anio": 1955,
+    "categoria": "Gran turismo",
+    "potencia": 215,
+    "historial": "Ejemplar de demostración de un clásico alemán con puertas de ala de gaviota. No corresponde a una inscripción real.",
+    "destacado": true,
+    "imagen": "images/mercedes-300-sl.jpg",
+    "alt": "Mercedes-Benz 300 SL negro con detalles cromados sobre el césped de una exposición",
+    "autorImagen": "MrWalkr",
+    "fuenteImagen": "https://commons.wikimedia.org/wiki/File:1955_Mercedes-Benz_300SL.jpg",
+    "licenciaImagen": "CC BY-SA 4.0",
+    "enlaceLicencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "id": "porsche-356-c",
+    "nombre": "Porsche 356 C Coupé",
+    "anio": 1964,
+    "categoria": "Deportivo",
+    "potencia": 75,
+    "historial": "Ejemplar de demostración para la selección de coupés europeos. No corresponde a una inscripción real.",
+    "destacado": true,
+    "imagen": "images/porsche-356-c.jpg",
+    "alt": "Porsche 356 C Coupé de 1964 fotografiado en una muestra de automóviles clásicos",
+    "autorImagen": "Sicnag",
+    "fuenteImagen": "https://commons.wikimedia.org/wiki/File:1964_Porsche_356C_Coupe_(30743500251).jpg",
+    "licenciaImagen": "CC BY 2.0",
+    "enlaceLicencia": "https://creativecommons.org/licenses/by/2.0/"
+  }
+]
