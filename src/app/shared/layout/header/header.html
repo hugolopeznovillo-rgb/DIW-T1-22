@@ -1,9 +1,27 @@
-<header class="header">
-  <a class="header__brand" routerLink="/" aria-label="Classic Motor Club, inicio">
-    <span class="header__emblem" aria-hidden="true">CM</span>
-    <span class="header__wordmark">Classic Motor <span class="header__subtitle">Club de automóviles históricos</span></span>
+<header class="header" (keydown.escape)="cerrarMenu(menuButton)">
+  <a class="header__brand" routerLink="/" aria-label="Classic Motor Club, inicio" (click)="cerrarMenu()">
+    <img class="header__logo" src="images/classic-motor-club.svg" alt="" width="640" height="132">
   </a>
-  <nav class="header__nav" aria-label="Navegación principal">
+  <button
+    class="header__toggle"
+    #menuButton
+    type="button"
+    aria-controls="navegacion-principal"
+    [attr.aria-label]="menuAbierto ? 'Cerrar menú de navegación' : 'Abrir menú de navegación'"
+    [attr.aria-expanded]="menuAbierto"
+    (click)="alternarMenu()"
+  >
+    <span class="header__toggle-line" aria-hidden="true"></span>
+    <span class="header__toggle-line" aria-hidden="true"></span>
+    <span class="header__toggle-line" aria-hidden="true"></span>
+  </button>
+  <nav
+    class="header__nav"
+    id="navegacion-principal"
+    aria-label="Navegación principal"
+    [class.header__nav--open]="menuAbierto"
+    (click)="cerrarMenu()"
+  >
     <a class="header__link" routerLink="/" routerLinkActive="header__link--active" [routerLinkActiveOptions]="{ exact: true }" ariaCurrentWhenActive="page">Inicio</a>
     <a class="header__link" routerLink="/catalogo" routerLinkActive="header__link--active" ariaCurrentWhenActive="page">Catálogo</a>
     <a class="header__link" routerLink="/itinerario" routerLinkActive="header__link--active" ariaCurrentWhenActive="page">Itinerario</a>

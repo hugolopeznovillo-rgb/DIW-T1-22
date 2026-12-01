@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 132" role="img" aria-labelledby="title description">
+  <title id="title">Classic Motor Club</title>
+  <desc id="description">Emblema circular con las iniciales CM y el nombre Club de Automóviles Históricos.</desc>
+  <circle cx="66" cy="66" r="61" fill="#103D30"/>
+  <circle cx="66" cy="66" r="54" fill="none" stroke="#F8F5EE" stroke-width="1.5"/>
+  <circle cx="66" cy="66" r="47" fill="none" stroke="#F8F5EE" stroke-opacity=".48" stroke-width="1"/>
+  <text x="66" y="77" fill="#F8F5EE" font-family="Georgia, 'Times New Roman', serif" font-size="39" font-style="italic" letter-spacing="-5" text-anchor="middle">CM</text>
+  <path d="M37 91h58" stroke="#F8F5EE" stroke-width="1"/>
+  <circle cx="66" cy="91" r="2" fill="#F8F5EE"/>
+  <text x="150" y="59" fill="#103D30" font-family="Georgia, 'Times New Roman', serif" font-size="35" letter-spacing="1">CLASSIC MOTOR</text>
+  <text x="152" y="88" fill="#103D30" font-family="Georgia, 'Times New Roman', serif" font-size="17" letter-spacing="6">CLUB</text>
+  <path d="M152 101h391" stroke="#103D30" stroke-opacity=".38" stroke-width="1"/>
+  <text x="152" y="119" fill="#666666" font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="2.1">CLUB DE AUTOMÓVILES HISTÓRICOS</text>
+</svg>
