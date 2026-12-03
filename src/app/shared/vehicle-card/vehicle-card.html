@@ -4,6 +4,12 @@
     <p class="card__eyebrow">{{ vehiculo().categoria }} · {{ vehiculo().anio }}</p>
     <h3 class="card__title">{{ vehiculo().nombre }}</h3>
     <p class="card__description">{{ vehiculo().potencia }} CV · {{ vehiculo().anio }}</p>
-    <p class="card__credit">Fotografía: <a class="card__credit-link" [href]="vehiculo().fuenteImagen">{{ vehiculo().autorImagen }}</a> · <a class="card__credit-link" [href]="vehiculo().enlaceLicencia">{{ vehiculo().licenciaImagen }}</a></p>
+    <p class="card__credit">
+      Fotografía: <a class="card__credit-link" [href]="vehiculo().fuenteImagen">{{ vehiculo().autorImagen }}</a>
+      · <a class="card__credit-link" [href]="vehiculo().enlaceLicencia">{{ vehiculo().licenciaImagen }}</a>
+      @if (vehiculo().cambiosImagen) {
+        <span class="card__credit-change"> · {{ vehiculo().cambiosImagen }}</span>
+      }
+    </p>
   </div>
 </article>

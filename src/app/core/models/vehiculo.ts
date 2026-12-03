@@ -12,4 +12,5 @@ export interface Vehiculo {
   fuenteImagen: string;
   licenciaImagen: string;
   enlaceLicencia: string;
+  cambiosImagen?: string;
 }

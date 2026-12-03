@@ -1,35 +1,52 @@
 # Créditos de las fotografías
 
-Las fotografías se conservan sin modificar. La interfaz puede recortarlas
-visualmente mediante `object-fit: cover`; el archivo original no cambia.
+Las imágenes nuevas se sirven desde archivos locales. Las fotografías del
+Ferrari y del Alfa Romeo se redimensionaron para optimizar su carga web; no se
+alteró el contenido representado. El recorte de la interfaz es únicamente
+visual.
 
-## Mercedes-Benz 300 SL
+## Ferrari 250 GT SWB Berlinetta
 
-- Archivo local: `mercedes-300-sl.jpg`.
-- Título original: «1955 Mercedes-Benz 300SL».
-- Autor: MrWalkr.
-- Fuente: https://commons.wikimedia.org/wiki/File:1955_Mercedes-Benz_300SL.jpg
+- Archivo local: `ferrari-250-gt-swb.jpg`.
+- Título original: «1960 Ferrari 250 GT SWB Berlinetta 3.0».
+- Autor: Vauxford.
+- Fuente: https://commons.wikimedia.org/wiki/File:1960_Ferrari_250_GT_SWB_Berlinetta_3.0.jpg
 - Licencia: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-- Utilizada en el banner y en las tarjetas de demostración.
+- Uso: imagen principal del Hero; redimensionada para la web.
 
-## Jaguar E-Type Roadster
+## Aston Martin DB5
 
-- Archivo local: `jaguar-e-type.jpg`.
-- Título original: «Jaguar E-Type Roadster 1961».
-- Autor: Calreyn88.
-- Fuente: https://commons.wikimedia.org/wiki/File:Jaguar_E-Type_Roadster_1961.jpg
-- Licencia: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+- Archivo local: `aston-martin-db5.jpg`.
+- Título original: «GoldenEye DB5».
+- Autor: Murgatroyd49.
+- Fuente: https://commons.wikimedia.org/wiki/File:GoldenEye_DB5.jpg
+- Licencia: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-## Porsche 356 C Coupé
+## Alfa Romeo Giulia Sprint GT 1600
 
-- Archivo local: `porsche-356-c.jpg`.
-- Título original: «1964 Porsche 356C Coupe (30743500251)».
-- Autor: Sicnag.
-- Fuente: https://commons.wikimedia.org/wiki/File:1964_Porsche_356C_Coupe_(30743500251).jpg
+- Archivo local: `alfa-romeo-giulia-sprint-gt.jpg`.
+- Título original: «1965 Alfa Romeo Giulia Sprint GT 1600 NL 01».
+- Autor: Rutger van der Maar.
+- Fuente: https://commons.wikimedia.org/wiki/File:1965_Alfa_Romeo_Giulia_Sprint_GT_1600_NL_01.jpg
+- Licencia: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+- Uso: redimensionada para la web.
+
+## Porsche 911 2.0 Coupé
+
+- Archivo local: `porsche-911-1965.jpg`.
+- Título original: «Porsche 911 1965 2.0 Coupè LFront Above PorscheM 9June2013 (14989658926)».
+- Autor: Valder137.
+- Fuente: https://commons.wikimedia.org/wiki/File:Porsche_911_1965_2.0_Coup%C3%A8_LFront_Above_PorscheM_9June2013_(14989658926).jpg
 - Licencia: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
 
-Los datos del JSON son ejemplos para desarrollar la aplicación. No acreditan
-participaciones, propiedad o historial de los vehículos fotografiados. Los
-valores técnicos son orientativos para la maqueta.
+## Imágenes anteriores conservadas
 
-Las licencias indicadas se aplican a las fotografías correspondientes.
+Los archivos de las fotografías anteriores se mantienen en el proyecto:
+
+- `mercedes-300-sl.jpg`: [MrWalkr, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:1955_Mercedes-Benz_300SL.jpg).
+- `jaguar-e-type.jpg`: [Calreyn88, CC0 1.0](https://commons.wikimedia.org/wiki/File:Jaguar_E-Type_Roadster_1961.jpg).
+- `porsche-356-c.jpg`: [Sicnag, CC BY 2.0](https://commons.wikimedia.org/wiki/File:1964_Porsche_356C_Coupe_(30743500251).jpg).
+
+Los datos de los vehículos son ejemplos de la maqueta. No acreditan
+participaciones, propiedad o historial de los vehículos fotografiados. Las
+potencias son orientativas.
