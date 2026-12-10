@@ -7,7 +7,7 @@ standalone y estilos SCSS propios.
 ## Repositorio y despliegue
 
 - Repositorio: [DIW-T1-22 en GitHub](https://github.com/hugolopeznovillo-rgb/DIW-T1-22).
-- Despliegue público: pendiente de publicación.
+- Despliegue público: https://diw-t1-22.vercel.app/
 
 ## Requisitos
 
@@ -69,20 +69,22 @@ se queda junto a esa pantalla.
 
 ## Requisitos de la evaluación
 
-La estructura prepara las cinco secciones solicitadas: Inicio, Catálogo,
-Itinerario, Inscripción y Guía de estilo (`/guia-estilo`). El trabajo final
-también debe cubrir filtros del catálogo con Signals, consumo del JSON,
-formulario validado, mapas, diseño responsive a 375, 768 y 1440 px, HTML
-semántico, BEM, foco visible y publicación pública. Consulta
-[`docs/requisitos.md`](docs/requisitos.md) para el desglose del enunciado.
+La aplicación ofrece las cinco secciones solicitadas: Inicio, Catálogo,
+Itinerario, Inscripción y Guía de estilo (`/guia-estilo`). El catálogo consume
+el JSON local y filtra con Signals; la inscripción valida sus campos en el
+navegador. Los datos de propietario y precio son demostrativos. Las vistas
+incluyen mapas y estilos responsive para 375, 768 y 1440 px, HTML semántico,
+BEM y foco visible. Consulta [`docs/requisitos.md`](docs/requisitos.md) para el
+desglose del enunciado.
 
 ## Herramientas e IA
 
 Se utiliza Angular CLI para la estructura y compilación, y SCSS para los estilos.
-Codex ha asistido en la organización del código, estilos y componentes. Las
-validaciones realizadas se limitan a revisiones estáticas y `git diff --check`;
-no se ha podido ejecutar la aplicación en este entorno. El alumno revisa y debe
-poder explicar y modificar el código entregado.
+Codex ha asistido en la organización del código, estilos y componentes. Antes de
+la entrega, se validó la compilación de producción con `npm run build` y el
+formato del diff con `git diff --check`. El proyecto no configura una suite
+automatizada de pruebas. El alumno revisa y debe poder explicar y modificar el
+código entregado.
 
 > El alumno debe ser capaz de explicar y modificar en directo cualquier parte de su código; lo que no sepa explicar no se considerará de su autoría.
 

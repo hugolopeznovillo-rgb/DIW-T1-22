@@ -216,29 +216,5 @@
     "fuenteImagen": "https://commons.wikimedia.org/wiki/File:1969_Dodge_Charger_green_R.jpg",
     "licenciaImagen": "Dominio público",
     "enlaceLicencia": "https://commons.wikimedia.org/wiki/File:1969_Dodge_Charger_green_R.jpg"
-  },
-  {
-    "id": "chevrolet-bel-air-1957",
-    "nombre": "Chevrolet Bel Air",
-    "anio": 1957,
-    "categoria": "Clásico americano",
-    "potencia": 220,
-    "historial": "Sedán americano de finales de los cincuenta, reconocido por su cromado generoso y su estética optimista.",
-    "propietario": "Route 66 Classics",
-    "ubicacion": "Murcia, España",
-    "estado": "Conservado",
-    "precio": 89000,
-    "kilometraje": 106500,
-    "matricula": "MU-57-BEL",
-    "motor": "4.6 L V8",
-    "transmision": "Automática 2 velocidades",
-    "combustible": "Gasolina",
-    "destacado": false,
-    "imagen": "images/chevrolet-bel-air-1957.jpg",
-    "alt": "Vista trasera de un Chevrolet Bel Air turquesa de 1957 con rueda de repuesto exterior",
-    "autorImagen": "Don O'Brien",
-    "fuenteImagen": "https://commons.wikimedia.org/wiki/File:1957_Chevrolet_(5912740800).jpg",
-    "licenciaImagen": "CC BY 2.0",
-    "enlaceLicencia": "https://creativecommons.org/licenses/by/2.0/"
   }
 ]

@@ -43,7 +43,6 @@ visual.
 
 - `toyota-2000gt-1967.jpg`: Toyota 2000GT; fotografía de Calreyn88. [Fuente](https://commons.wikimedia.org/wiki/File:1967_Toyota_2000GT.jpg), licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - `dodge-charger-1969.jpg`: Dodge Charger 1969; fotografía de CZmarlin (Christopher Ziemnowicz), publicada en dominio público. [Fuente](https://commons.wikimedia.org/wiki/File:1969_Dodge_Charger_green_R.jpg).
-- `chevrolet-bel-air-1957.jpg`: Chevrolet Bel Air 1957 con rueda de repuesto exterior; fotografía de Don O'Brien. [Fuente](https://commons.wikimedia.org/wiki/File:1957_Chevrolet_(5912740800).jpg), licencia [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
 
 ## Imágenes anteriores conservadas
 
