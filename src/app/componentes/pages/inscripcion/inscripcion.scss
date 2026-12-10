@@ -1,1 +1,188 @@
-// Estilos propios del formulario de inscripción.
+@use '../../../../styles/variables' as v;
+
+:host {
+  display: block;
+}
+
+.inscripcion {
+  padding-block: v.$space-lg;
+}
+
+.inscripcion__header {
+  max-width: 48rem;
+  margin-bottom: v.$space-lg;
+}
+
+.inscripcion__eyebrow {
+  margin: 0 0 v.$space-sm;
+  color: v.$color-leather;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.inscripcion__title {
+  margin: 0 0 v.$space-sm;
+  color: v.$color-primary;
+  font-size: 2rem;
+  font-weight: normal;
+}
+
+.inscripcion__description {
+  max-width: 58ch;
+  margin: 0;
+  color: v.$color-muted;
+}
+
+.inscripcion__form,
+.inscripcion__success {
+  border: 1px solid v.$color-border;
+  background: v.$color-surface;
+}
+
+.inscripcion__form {
+  display: grid;
+  gap: v.$space-lg;
+  padding: v.$space-md;
+}
+
+.inscripcion__fieldset {
+  display: grid;
+  min-width: 0;
+  gap: v.$space-md;
+  margin: 0;
+  padding: v.$space-md 0 0;
+  border: 0;
+  border-top: 1px solid v.$color-border;
+}
+
+.inscripcion__legend {
+  padding-right: v.$space-sm;
+  color: v.$color-primary;
+  font-family: v.$font-heading;
+  font-size: 1.25rem;
+}
+
+.inscripcion__field {
+  display: grid;
+  gap: v.$space-xs;
+  color: v.$color-text;
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+
+.inscripcion__control {
+  width: 100%;
+  min-height: 2.75rem;
+  border: 1px solid v.$color-border;
+  border-radius: v.$radius-sm;
+  background: v.$color-surface;
+  color: v.$color-text;
+  font: 400 0.9375rem v.$font-body;
+  padding-inline: v.$space-sm;
+}
+
+.inscripcion__control:focus-visible {
+  border-color: v.$color-primary;
+  outline: 3px solid rgb(169 121 65 / 35%);
+  outline-offset: 2px;
+}
+
+.inscripcion__control--textarea {
+  min-height: 7rem;
+  padding-block: v.$space-sm;
+  resize: vertical;
+}
+
+.inscripcion__error {
+  color: #8a2e32;
+  font-size: 0.6875rem;
+  font-weight: 400;
+}
+
+.inscripcion__privacy {
+  display: flex;
+  align-items: flex-start;
+  gap: v.$space-sm;
+  color: v.$color-text;
+  font-size: 0.8125rem;
+}
+
+.inscripcion__privacy input {
+  width: 1.125rem;
+  height: 1.125rem;
+  margin-top: 0.15rem;
+  accent-color: v.$color-primary;
+}
+
+.inscripcion__submit {
+  width: 100%;
+}
+
+.inscripcion__success {
+  max-width: 42rem;
+  padding: v.$space-xl v.$space-md;
+  text-align: center;
+}
+
+.inscripcion__success-mark {
+  display: grid;
+  width: 4rem;
+  height: 4rem;
+  margin: 0 auto v.$space-md;
+  place-items: center;
+  border-radius: 50%;
+  background: v.$color-primary;
+  color: v.$color-on-primary;
+  font-size: 1.75rem;
+}
+
+.inscripcion__success-eyebrow {
+  margin: 0 0 v.$space-xs;
+  color: v.$color-leather;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.inscripcion__success-title {
+  margin: 0 0 v.$space-sm;
+  color: v.$color-primary;
+}
+
+.inscripcion__success-text {
+  margin: 0 0 v.$space-lg;
+  color: v.$color-muted;
+}
+
+@media (min-width: 375px) {
+  .inscripcion__title {
+    font-size: 2.25rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .inscripcion__form {
+    padding: v.$space-lg;
+  }
+
+  .inscripcion__fieldset {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .inscripcion__field--wide {
+    grid-column: 1 / -1;
+  }
+
+  .inscripcion__submit {
+    width: auto;
+    justify-self: end;
+  }
+}
+
+@media (min-width: 1440px) {
+  .inscripcion__title {
+    font-size: 3rem;
+  }
+}

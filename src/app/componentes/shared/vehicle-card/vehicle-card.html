@@ -1,21 +1,11 @@
 <article class="card">
-  @if (detalle()) {
-    <button class="card__media card__media--button" type="button" [attr.aria-label]="'Abrir ficha de ' + vehiculo().nombre" (click)="abrirDetalle()">
-      <img class="card__image" [src]="vehiculo().imagen" [alt]="vehiculo().alt" width="900" height="600" loading="lazy">
-      <span class="card__overlay">
-        <span class="card__overlay-meta">{{ vehiculo().anio }} · {{ vehiculo().potencia }} CV</span>
-        <span class="card__overlay-action">Ver ficha ↗</span>
-      </span>
-    </button>
-  } @else {
-    <a class="card__media" routerLink="/catalogo" [queryParams]="{ vehiculo: vehiculo().id }" [attr.aria-label]="'Ver ' + vehiculo().nombre + ' en el catálogo'">
-      <img class="card__image" [src]="vehiculo().imagen" [alt]="vehiculo().alt" width="900" height="600" loading="lazy">
-      <span class="card__overlay">
-        <span class="card__overlay-meta">{{ vehiculo().anio }} · {{ vehiculo().potencia }} CV</span>
-        <span class="card__overlay-action">Ver en catálogo ↗</span>
-      </span>
-    </a>
-  }
+  <a class="card__media" [routerLink]="['/catalogo', vehiculo().id]" [attr.aria-label]="'Abrir ficha de ' + vehiculo().nombre">
+    <img class="card__image" [src]="vehiculo().imagen" [alt]="vehiculo().alt" width="900" height="600" loading="lazy">
+    <span class="card__overlay">
+      <span class="card__overlay-meta">{{ vehiculo().anio }} · {{ vehiculo().potencia }} CV</span>
+      <span class="card__overlay-action">Ver ficha ↗</span>
+    </span>
+  </a>
   <div class="card__body">
     <p class="card__eyebrow">{{ vehiculo().categoria }} · {{ vehiculo().anio }}</p>
     <h3 class="card__title">{{ vehiculo().nombre }}</h3>

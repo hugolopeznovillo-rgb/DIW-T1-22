@@ -1,16 +1,14 @@
-import { DecimalPipe } from '@angular/common';
-import { Component, computed, effect, inject, signal } from '@angular/core';
+import { Component, computed, inject, signal } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
-import { ActivatedRoute, RouterLink } from '@angular/router';
+import { ActivatedRoute } from '@angular/router';
 import { catchError, of } from 'rxjs';
-import { Vehiculo } from '../../../core/models/vehiculo';
 import { VehiculosService } from '../../../core/services/vehiculos';
 import { VehicleCard } from '../../shared/vehicle-card/vehicle-card';
 
 @Component({
   selector: 'app-catalogo',
   standalone: true,
-  imports: [DecimalPipe, RouterLink, VehicleCard],
+  imports: [VehicleCard],
   templateUrl: './catalogo.html',
   styleUrl: './catalogo.scss',
 })
@@ -25,24 +23,10 @@ export class Catalogo {
   protected readonly categoria = signal('Todas');
   protected readonly anio = signal('Todos');
   protected readonly orden = signal('nombre');
-  protected readonly seleccionado = signal<Vehiculo | null>(null);
 
   constructor() {
-    effect(() => {
-      const vehiculoId = this.route.snapshot.queryParamMap.get('vehiculo');
-      const vehiculos = this.vehiculos();
-      if (vehiculoId) {
-        this.seleccionado.set(vehiculos.find((item) => item.id === vehiculoId) ?? null);
-      }
-    });
-
     this.route.queryParamMap.subscribe((parametros) => {
       this.busqueda.set(parametros.get('buscar') ?? '');
-      const vehiculoId = parametros.get('vehiculo');
-      if (vehiculoId) {
-        const vehiculo = this.vehiculos().find((item) => item.id === vehiculoId);
-        this.seleccionado.set(vehiculo ?? null);
-      }
     });
   }
 
@@ -88,14 +72,6 @@ export class Catalogo {
 
   protected actualizarOrden(evento: Event): void {
     this.orden.set((evento.target as HTMLSelectElement).value);
-  }
-
-  protected seleccionarVehiculo(vehiculo: Vehiculo): void {
-    this.seleccionado.set(vehiculo);
-  }
-
-  protected cerrarDetalle(): void {
-    this.seleccionado.set(null);
   }
 
   protected limpiarFiltros(): void {

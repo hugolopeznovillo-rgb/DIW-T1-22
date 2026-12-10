@@ -13,6 +13,11 @@ export const routes: Routes = [
     loadComponent: () => import('./componentes/pages/catalogo/catalogo').then((m) => m.Catalogo),
   },
   {
+    path: 'catalogo/:id',
+    title: 'Ficha del vehículo | Classic Motor',
+    loadComponent: () => import('./componentes/pages/catalogo/vehiculo-detalle').then((m) => m.VehiculoDetalle),
+  },
+  {
     path: 'itinerario',
     title: 'Itinerario y programa oficial | Classic Motor',
     loadComponent: () => import('./componentes/pages/itinerario/itinerario').then((m) => m.Itinerario),

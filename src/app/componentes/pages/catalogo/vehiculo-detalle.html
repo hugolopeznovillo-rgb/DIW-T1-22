@@ -1,0 +1,46 @@
+<section class="detalle" aria-labelledby="detalle-titulo">
+  @if (vehiculo(); as coche) {
+    <a class="detalle__back" routerLink="/catalogo">← Volver al catálogo</a>
+
+    <article class="detalle__card">
+      <div class="detalle__media">
+        <img class="detalle__image" [src]="coche.imagen" [alt]="coche.alt" width="1200" height="800">
+        <span class="detalle__tag">Ejemplar disponible</span>
+      </div>
+
+      <div class="detalle__content">
+        <p class="detalle__eyebrow">{{ coche.categoria }} · {{ coche.anio }}</p>
+        <h1 class="detalle__title" id="detalle-titulo">{{ coche.nombre }}</h1>
+        <p class="detalle__price"><span>{{ coche.precio | number:'1.0-0' }} €</span><small>Precio orientativo</small></p>
+        <p class="detalle__history">{{ coche.historial }}</p>
+
+        <dl class="detalle__specs">
+          <div><dt>Año</dt><dd>{{ coche.anio }}</dd></div>
+          <div><dt>Potencia</dt><dd>{{ coche.potencia }} CV</dd></div>
+          <div><dt>Motor</dt><dd>{{ coche.motor }}</dd></div>
+          <div><dt>Transmisión</dt><dd>{{ coche.transmision }}</dd></div>
+          <div><dt>Combustible</dt><dd>{{ coche.combustible }}</dd></div>
+          <div><dt>Kilometraje</dt><dd>{{ coche.kilometraje | number:'1.0-0' }} km</dd></div>
+        </dl>
+
+        <section class="detalle__owner" aria-labelledby="propietario-titulo">
+          <p class="detalle__owner-label" id="propietario-titulo">Propiedad</p>
+          <div class="detalle__owner-grid">
+            <div><span>Propietario</span><strong>{{ coche.propietario }}</strong></div>
+            <div><span>Ubicación</span><strong>{{ coche.ubicacion }}</strong></div>
+            <div><span>Estado</span><strong>{{ coche.estado }}</strong></div>
+            <div><span>Matrícula</span><strong>{{ coche.matricula }}</strong></div>
+          </div>
+        </section>
+
+        <a class="button detalle__cta" routerLink="/inscripcion" [queryParams]="{ vehiculo: coche.id }">Solicitar información</a>
+        <p class="detalle__notice">Datos y propietario inventados para fines académicos.</p>
+      </div>
+    </article>
+  } @else {
+    <div class="detalle__empty">
+      <p class="detalle__empty-title">Vehículo no encontrado</p>
+      <a class="button" routerLink="/catalogo">Volver al catálogo</a>
+    </div>
+  }
+</section>

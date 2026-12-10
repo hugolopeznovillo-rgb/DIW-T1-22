@@ -1,3 +1,29 @@
 <footer class="footer">
-  <p class="footer__text">Classic Motor Club · Proyecto académico DIW-T1-22</p>
+  <div class="footer__main">
+    <section class="footer__brand-block" aria-labelledby="footer-brand">
+      <a class="footer__brand" id="footer-brand" routerLink="/">
+        <span class="footer__brand-name">Classic Motor</span>
+        <span class="footer__brand-club">Club</span>
+      </a>
+      <p class="footer__tagline">Historias sobre ruedas. Clásicos que siguen en movimiento.</p>
+    </section>
+
+    <nav class="footer__nav" aria-label="Enlaces del pie de página">
+      <h2 class="footer__heading">Explora</h2>
+      <a routerLink="/catalogo">Catálogo</a>
+      <a routerLink="/itinerario">Itinerario</a>
+      <a routerLink="/inscripcion">Inscripción</a>
+    </nav>
+
+    <section class="footer__note" aria-labelledby="footer-project">
+      <h2 class="footer__heading" id="footer-project">Sobre el proyecto</h2>
+      <p>Proyecto académico DIW-T1-22. Los propietarios, precios y datos de los vehículos son demostrativos.</p>
+      <a routerLink="/guia-estilo">Consultar la guía de estilo</a>
+    </section>
+  </div>
+
+  <div class="footer__bottom">
+    <p>© {{ currentYear }} Classic Motor Club · DIW-T1-22</p>
+    <a class="footer__top-link" routerLink="/" aria-label="Volver al inicio">Volver al inicio <span aria-hidden="true">↑</span></a>
+  </div>
 </footer>

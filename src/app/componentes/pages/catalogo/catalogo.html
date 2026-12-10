@@ -45,44 +45,6 @@
     <p class="catalogo__count">{{ filtrados().length }} {{ filtrados().length === 1 ? 'vehículo' : 'vehículos' }}</p>
   </div>
 
-  @if (seleccionado(); as vehiculo) {
-    <article class="ficha" aria-labelledby="ficha-titulo">
-      <button class="ficha__close" type="button" aria-label="Cerrar ficha del vehículo" (click)="cerrarDetalle()">×</button>
-      <div class="ficha__media">
-        <img class="ficha__image" [src]="vehiculo.imagen" [alt]="vehiculo.alt">
-        <span class="ficha__tag">Ejemplar disponible</span>
-      </div>
-      <div class="ficha__content">
-        <p class="ficha__eyebrow">{{ vehiculo.categoria }} · {{ vehiculo.anio }}</p>
-        <h2 class="ficha__title" id="ficha-titulo">{{ vehiculo.nombre }}</h2>
-        <p class="ficha__price"><span>{{ vehiculo.precio | number:'1.0-0' }} €</span><small>Precio orientativo</small></p>
-        <p class="ficha__history">{{ vehiculo.historial }}</p>
-
-        <dl class="ficha__specs">
-          <div><dt>Año</dt><dd>{{ vehiculo.anio }}</dd></div>
-          <div><dt>Potencia</dt><dd>{{ vehiculo.potencia }} CV</dd></div>
-          <div><dt>Motor</dt><dd>{{ vehiculo.motor }}</dd></div>
-          <div><dt>Transmisión</dt><dd>{{ vehiculo.transmision }}</dd></div>
-          <div><dt>Combustible</dt><dd>{{ vehiculo.combustible }}</dd></div>
-          <div><dt>Kilometraje</dt><dd>{{ vehiculo.kilometraje | number:'1.0-0' }} km</dd></div>
-        </dl>
-
-        <section class="ficha__owner" aria-labelledby="propietario-titulo">
-          <p class="ficha__owner-label" id="propietario-titulo">Propiedad</p>
-          <div class="ficha__owner-grid">
-            <div><span>Propietario</span><strong>{{ vehiculo.propietario }}</strong></div>
-            <div><span>Ubicación</span><strong>{{ vehiculo.ubicacion }}</strong></div>
-            <div><span>Estado</span><strong>{{ vehiculo.estado }}</strong></div>
-            <div><span>Matrícula</span><strong>{{ vehiculo.matricula }}</strong></div>
-          </div>
-        </section>
-
-        <a class="button ficha__cta" routerLink="/inscripcion" [queryParams]="{ vehiculo: vehiculo.id }">Solicitar información</a>
-        <p class="ficha__notice">Datos y propietario inventados para fines académicos.</p>
-      </div>
-    </article>
-  }
-
   @if (vehiculos().length === 0) {
     <p class="catalogo__status" role="status">No se han podido cargar los vehículos.</p>
   } @else if (filtrados().length === 0) {
@@ -94,7 +56,7 @@
   } @else {
     <div class="catalogo__grid">
       @for (vehiculo of filtrados(); track vehiculo.id) {
-        <app-vehicle-card [vehiculo]="vehiculo" [detalle]="true" (seleccionar)="seleccionarVehiculo($event)" />
+        <app-vehicle-card [vehiculo]="vehiculo" />
       }
     </div>
   }

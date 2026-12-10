@@ -39,6 +39,12 @@ visual.
 - Fuente: https://commons.wikimedia.org/wiki/File:Porsche_911_1965_2.0_Coup%C3%A8_LFront_Above_PorscheM_9June2013_(14989658926).jpg
 - Licencia: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
 
+## Fotografías nuevas del catálogo
+
+- `toyota-2000gt-1967.jpg`: Toyota 2000GT; fotografía de Calreyn88. [Fuente](https://commons.wikimedia.org/wiki/File:1967_Toyota_2000GT.jpg), licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- `dodge-charger-1969.jpg`: Dodge Charger 1969; fotografía de CZmarlin (Christopher Ziemnowicz), publicada en dominio público. [Fuente](https://commons.wikimedia.org/wiki/File:1969_Dodge_Charger_green_R.jpg).
+- `chevrolet-bel-air-1957.jpg`: Chevrolet Bel Air 1957 con rueda de repuesto exterior; fotografía de Don O'Brien. [Fuente](https://commons.wikimedia.org/wiki/File:1957_Chevrolet_(5912740800).jpg), licencia [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+
 ## Imágenes anteriores conservadas
 
 Los archivos de las fotografías anteriores se mantienen en el proyecto:
@@ -47,6 +53,6 @@ Los archivos de las fotografías anteriores se mantienen en el proyecto:
 - `jaguar-e-type.jpg`: [Calreyn88, CC0 1.0](https://commons.wikimedia.org/wiki/File:Jaguar_E-Type_Roadster_1961.jpg).
 - `porsche-356-c.jpg`: [Sicnag, CC BY 2.0](https://commons.wikimedia.org/wiki/File:1964_Porsche_356C_Coupe_(30743500251).jpg).
 
-Los datos de los vehículos son ejemplos de la maqueta. No acreditan
-participaciones, propiedad o historial de los vehículos fotografiados. Las
-potencias son orientativas.
+Los datos de propietarios, precios, matrículas, kilometraje e historial son
+ejemplos de la maqueta. No acreditan propiedad o historial de los vehículos
+fotografiados. Las potencias son orientativas.
