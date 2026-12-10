@@ -74,15 +74,15 @@ Itinerario, Inscripción y Guía de estilo (`/guia-estilo`). El trabajo final
 también debe cubrir filtros del catálogo con Signals, consumo del JSON,
 formulario validado, mapas, diseño responsive a 375, 768 y 1440 px, HTML
 semántico, BEM, foco visible y publicación pública. Consulta
-[`docs/requisitos.md`](docs/requisitos.md) para el desglose del enunciado y
-[`docs/avance-09.md`](docs/avance-09.md) para el estado funcional documentado.
+[`docs/requisitos.md`](docs/requisitos.md) para el desglose del enunciado.
 
 ## Herramientas e IA
 
 Se utiliza Angular CLI para la estructura y compilación, y SCSS para los estilos.
-Codex ha asistido en la organización del código y en cambios de estilos y
-componentes; las validaciones técnicas se documentan en el avance del proyecto.
-El alumno revisa y debe poder explicar y modificar el código entregado.
+Codex ha asistido en la organización del código, estilos y componentes. Las
+validaciones realizadas se limitan a revisiones estáticas y `git diff --check`;
+no se ha podido ejecutar la aplicación en este entorno. El alumno revisa y debe
+poder explicar y modificar el código entregado.
 
 > El alumno debe ser capaz de explicar y modificar en directo cualquier parte de su código; lo que no sepa explicar no se considerará de su autoría.
 
