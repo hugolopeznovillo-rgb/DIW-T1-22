@@ -13,4 +13,13 @@ export interface Vehiculo {
   licenciaImagen: string;
   enlaceLicencia: string;
   cambiosImagen?: string;
+  propietario: string;
+  ubicacion: string;
+  estado: string;
+  precio: number;
+  kilometraje: number;
+  matricula: string;
+  motor: string;
+  transmision: string;
+  combustible: string;
 }

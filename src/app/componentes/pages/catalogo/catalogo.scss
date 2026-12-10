@@ -111,6 +111,173 @@
   color: v.$color-muted;
 }
 
+.ficha {
+  position: relative;
+  display: grid;
+  overflow: hidden;
+  margin-bottom: v.$space-lg;
+  border: 1px solid v.$color-border;
+  background: v.$color-surface;
+  box-shadow: v.$shadow-card;
+}
+
+.ficha__close {
+  position: absolute;
+  top: v.$space-sm;
+  right: v.$space-sm;
+  z-index: 2;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 1px solid rgb(255 255 255 / 70%);
+  border-radius: 50%;
+  background: rgb(9 41 31 / 88%);
+  color: v.$color-on-primary;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.ficha__media {
+  position: relative;
+  min-height: 18rem;
+  background: v.$color-primary-dark;
+}
+
+.ficha__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 18rem;
+  object-fit: cover;
+}
+
+.ficha__tag {
+  position: absolute;
+  bottom: v.$space-md;
+  left: v.$space-md;
+  padding: v.$space-xs v.$space-sm;
+  background: v.$color-surface;
+  color: v.$color-primary;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.ficha__content {
+  padding: v.$space-lg v.$space-md;
+}
+
+.ficha__eyebrow {
+  margin: 0 0 v.$space-sm;
+  color: v.$color-leather;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.ficha__title {
+  margin: 0 0 v.$space-md;
+  color: v.$color-primary;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: normal;
+}
+
+.ficha__price {
+  display: flex;
+  align-items: baseline;
+  gap: v.$space-sm;
+  margin: 0 0 v.$space-md;
+  color: v.$color-primary;
+}
+
+.ficha__price span {
+  font-family: v.$font-heading;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.ficha__price small {
+  color: v.$color-muted;
+  font-size: 0.6875rem;
+}
+
+.ficha__history {
+  margin: 0 0 v.$space-md;
+  color: v.$color-muted;
+  line-height: 1.7;
+}
+
+.ficha__specs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0 0 v.$space-md;
+  border-top: 1px solid v.$color-border;
+}
+
+.ficha__specs div {
+  padding: v.$space-sm;
+  border-bottom: 1px solid v.$color-border;
+}
+
+.ficha__specs dt {
+  color: v.$color-muted;
+  font-size: 0.6875rem;
+  text-transform: uppercase;
+}
+
+.ficha__specs dd {
+  margin: v.$space-xs 0 0;
+  color: v.$color-text;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.ficha__owner {
+  margin-bottom: v.$space-md;
+  padding: v.$space-md;
+  background: v.$color-background;
+}
+
+.ficha__owner-label {
+  margin: 0 0 v.$space-sm;
+  color: v.$color-leather;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.ficha__owner-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: v.$space-sm;
+}
+
+.ficha__owner-grid div {
+  display: grid;
+  gap: v.$space-xs;
+}
+
+.ficha__owner-grid span {
+  color: v.$color-muted;
+  font-size: 0.6875rem;
+}
+
+.ficha__owner-grid strong {
+  font-size: 0.8125rem;
+}
+
+.ficha__cta {
+  width: 100%;
+}
+
+.ficha__notice {
+  margin: v.$space-sm 0 0;
+  color: v.$color-muted;
+  font-size: 0.6875rem;
+  text-align: center;
+}
+
 @media (min-width: 375px) {
   .catalogo__title {
     font-size: 2.25rem;
@@ -118,6 +285,19 @@
 }
 
 @media (min-width: 768px) {
+  .ficha {
+    grid-template-columns: minmax(18rem, 1.12fr) minmax(20rem, 0.88fr);
+  }
+
+  .ficha__media,
+  .ficha__image {
+    min-height: 34rem;
+  }
+
+  .ficha__content {
+    padding: v.$space-xl v.$space-lg;
+  }
+
   .catalogo__toolbar {
     grid-template-columns: 2fr repeat(3, minmax(8rem, 1fr)) auto;
     align-items: end;

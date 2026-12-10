@@ -221,6 +221,65 @@ $grey: #666666;
   background: v.$color-surface;
 }
 
+.location {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  padding: v.$space-xl v.$space-md v.$space-lg;
+  background: v.$color-primary-dark;
+  color: v.$color-on-primary;
+}
+
+.location__heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: v.$space-md;
+  width: 100%;
+  max-width: v.$content-width;
+  margin: 0 auto v.$space-md;
+}
+
+.location__eyebrow {
+  margin: 0 0 v.$space-xs;
+  color: #dcae78;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.location__title {
+  margin: 0;
+  color: v.$color-on-primary;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: normal;
+}
+
+.location__address {
+  max-width: 28rem;
+  margin: 0;
+  color: rgb(250 247 242 / 72%);
+  font-size: 0.875rem;
+}
+
+.location__map {
+  width: 100%;
+  max-width: v.$content-width;
+  height: 24rem;
+  margin: 0 auto;
+  overflow: hidden;
+  border: 1px solid rgb(250 247 242 / 18%);
+  background: v.$color-surface;
+}
+
+.location__map-frame {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
 @media (min-width: 768px) {
   .featured__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));

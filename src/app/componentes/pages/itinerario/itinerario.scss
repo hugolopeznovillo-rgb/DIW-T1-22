@@ -1,1 +1,280 @@
-// Estilos propios del itinerario y el mapa de etapas.
+@use '../../../../styles/variables' as v;
+
+:host {
+  display: block;
+}
+
+.itinerario {
+  padding-block: v.$space-lg;
+}
+
+.itinerario__header {
+  max-width: 48rem;
+  margin-bottom: v.$space-xl;
+}
+
+.itinerario__eyebrow {
+  margin: 0 0 v.$space-sm;
+  color: v.$color-leather;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.itinerario__title {
+  margin: 0 0 v.$space-sm;
+  color: v.$color-primary;
+  font-size: 2rem;
+  font-weight: normal;
+}
+
+.itinerario__description {
+  max-width: 58ch;
+  margin: 0;
+  color: v.$color-muted;
+}
+
+.itinerario__layout {
+  display: grid;
+  gap: v.$space-xl;
+}
+
+.itinerario__section-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: v.$space-sm;
+  margin-bottom: v.$space-md;
+  padding-bottom: v.$space-sm;
+  border-bottom: 1px solid v.$color-border;
+}
+
+.itinerario__section-title {
+  margin: 0;
+  color: v.$color-primary;
+  font-size: 1.25rem;
+}
+
+.itinerario__section-note {
+  margin: 0;
+  color: v.$color-muted;
+  font-size: 0.6875rem;
+  text-align: right;
+}
+
+.itinerario__timeline {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.itinerario__stop {
+  display: grid;
+  grid-template-columns: 3.75rem 1px minmax(0, 1fr);
+  column-gap: v.$space-md;
+}
+
+.itinerario__time {
+  padding-top: 0.15rem;
+  color: v.$color-primary;
+  font-family: v.$font-heading;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.itinerario__stop-marker {
+  width: 0.75rem;
+  height: 0.75rem;
+  margin-left: -0.375rem;
+  border: 2px solid v.$color-primary;
+  border-radius: 50%;
+  background: v.$color-background;
+  box-shadow: 0 0 0 4px v.$color-background;
+}
+
+.itinerario__stop-marker::after {
+  content: '';
+  display: block;
+  width: 1px;
+  height: calc(100% + 6.5rem);
+  margin-left: 0.25rem;
+  background: v.$color-border;
+}
+
+.itinerario__stop:last-child .itinerario__stop-marker::after {
+  display: none;
+}
+
+.itinerario__stop-content {
+  min-height: 8.5rem;
+  padding: 0 0 v.$space-lg;
+}
+
+.itinerario__stop-type {
+  margin: 0 0 v.$space-xs;
+  color: v.$color-leather;
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.itinerario__stop-title {
+  margin: 0 0 v.$space-xs;
+  color: v.$color-text;
+  font-size: 1.125rem;
+}
+
+.itinerario__stop-text {
+  margin: 0;
+  color: v.$color-muted;
+  font-size: 0.875rem;
+  line-height: 1.65;
+}
+
+.itinerario__map {
+  position: relative;
+  min-height: 30rem;
+  overflow: hidden;
+  border: 1px solid v.$color-border;
+  background: v.$color-surface;
+}
+
+.itinerario__map-frame {
+  display: block;
+  width: 100%;
+  height: 30rem;
+  border: 0;
+}
+
+.itinerario__road {
+  position: absolute;
+  height: 0.5rem;
+  border-radius: 999px;
+  background: v.$color-chrome;
+  box-shadow: inset 0 0 0 1px rgb(98 100 94 / 20%);
+  transform-origin: left center;
+}
+
+.itinerario__road--one {
+  top: 18%;
+  left: 12%;
+  width: 35%;
+  transform: rotate(30deg);
+}
+
+.itinerario__road--two {
+  top: 47%;
+  left: 38%;
+  width: 38%;
+  transform: rotate(-24deg);
+}
+
+.itinerario__road--three {
+  top: 68%;
+  left: 58%;
+  width: 29%;
+  transform: rotate(-34deg);
+}
+
+.itinerario__point {
+  position: absolute;
+  z-index: 1;
+  display: grid;
+  width: 6.5rem;
+  justify-items: center;
+  gap: v.$space-xs;
+  text-align: center;
+}
+
+.itinerario__point-number {
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  border: 3px solid v.$color-surface;
+  border-radius: 50%;
+  background: v.$color-primary;
+  color: v.$color-on-primary;
+  box-shadow: 0 0.35rem 1rem rgb(18 60 47 / 18%);
+  font-size: 0.6875rem;
+  font-weight: 700;
+}
+
+.itinerario__point-name {
+  max-width: 7rem;
+  padding: v.$space-xs v.$space-sm;
+  background: rgb(250 247 242 / 92%);
+  color: v.$color-text;
+  font-size: 0.625rem;
+  font-weight: 700;
+}
+
+.itinerario__point--start { left: 4%; bottom: 12%; }
+.itinerario__point--sierra { left: 20%; top: 23%; }
+.itinerario__point--mirador { left: 43%; top: 43%; }
+.itinerario__point--pueblo { right: 20%; top: 18%; }
+.itinerario__point--finish { right: 3%; bottom: 8%; }
+
+.itinerario__map-caption {
+  position: absolute;
+  right: v.$space-sm;
+  bottom: v.$space-sm;
+  margin: 0;
+  color: v.$color-muted;
+  font-size: 0.625rem;
+}
+
+.itinerario__facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: v.$space-md 0 0;
+  border: 1px solid v.$color-border;
+  background: v.$color-surface;
+}
+
+.itinerario__facts div {
+  padding: v.$space-md v.$space-sm;
+  text-align: center;
+}
+
+.itinerario__facts div + div {
+  border-left: 1px solid v.$color-border;
+}
+
+.itinerario__facts dt {
+  color: v.$color-muted;
+  font-size: 0.625rem;
+  text-transform: uppercase;
+}
+
+.itinerario__facts dd {
+  margin: v.$space-xs 0 0;
+  color: v.$color-primary;
+  font-family: v.$font-heading;
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+@media (min-width: 375px) {
+  .itinerario__title {
+    font-size: 2.25rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .itinerario__layout {
+    grid-template-columns: minmax(18rem, 0.85fr) minmax(22rem, 1.15fr);
+  }
+
+  .itinerario__title {
+    font-size: 2.75rem;
+  }
+}
+
+@media (min-width: 1440px) {
+  .itinerario__title {
+    font-size: 3rem;
+  }
+}

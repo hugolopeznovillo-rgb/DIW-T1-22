@@ -1,4 +1,88 @@
-<section class="page" aria-labelledby="itinerario-titulo">
-  <h1 class="page__title" id="itinerario-titulo">Itinerario y programa oficial</h1>
-  <p class="page__description">Próximamente: cronograma de actividades y mapa de las etapas.</p>
+<section class="itinerario" aria-labelledby="itinerario-titulo">
+  <header class="itinerario__header">
+    <p class="itinerario__eyebrow">Jornada del rally</p>
+    <h1 class="itinerario__title" id="itinerario-titulo">Itinerario y programa</h1>
+    <p class="itinerario__description">Una jornada diseñada para recorrer buenos asientos de conducción, compartir historias y llegar a una concentración a ritmo clásico.</p>
+  </header>
+
+  <div class="itinerario__layout">
+    <section class="itinerario__schedule" aria-labelledby="programa-titulo">
+      <div class="itinerario__section-heading">
+        <h2 class="itinerario__section-title" id="programa-titulo">Programa del día</h2>
+        <p class="itinerario__section-note">Horario orientativo</p>
+      </div>
+
+      <ol class="itinerario__timeline">
+        <li class="itinerario__stop">
+          <time class="itinerario__time" datetime="08:30">08:30</time>
+          <div class="itinerario__stop-marker" aria-hidden="true"></div>
+          <article class="itinerario__stop-content">
+            <p class="itinerario__stop-type">Recepción</p>
+            <h3 class="itinerario__stop-title">Concentración y acreditación</h3>
+            <p class="itinerario__stop-text">Entrega de dorsales, revisión documental y bienvenida en el punto de encuentro.</p>
+          </article>
+        </li>
+        <li class="itinerario__stop">
+          <time class="itinerario__time" datetime="09:30">09:30</time>
+          <div class="itinerario__stop-marker" aria-hidden="true"></div>
+          <article class="itinerario__stop-content">
+            <p class="itinerario__stop-type">Salida neutralizada</p>
+            <h3 class="itinerario__stop-title">Primera etapa: Sierra Norte</h3>
+            <p class="itinerario__stop-text">Primer tramo de carretera abierta, con circulación prudente y velocidad marcada por la organización.</p>
+          </article>
+        </li>
+        <li class="itinerario__stop">
+          <time class="itinerario__time" datetime="11:15">11:15</time>
+          <div class="itinerario__stop-marker" aria-hidden="true"></div>
+          <article class="itinerario__stop-content">
+            <p class="itinerario__stop-type">Avituallamiento</p>
+            <h3 class="itinerario__stop-title">Mirador del Valle</h3>
+            <p class="itinerario__stop-text">Revisión rápida de vehículos, café y fotografía colectiva antes de continuar la ruta.</p>
+          </article>
+        </li>
+        <li class="itinerario__stop">
+          <time class="itinerario__time" datetime="13:00">13:00</time>
+          <div class="itinerario__stop-marker" aria-hidden="true"></div>
+          <article class="itinerario__stop-content">
+            <p class="itinerario__stop-type">Almuerzo</p>
+            <h3 class="itinerario__stop-title">Pueblo histórico</h3>
+            <p class="itinerario__stop-text">Descanso, exposición de vehículos y tiempo libre para conocer el entorno y la gastronomía local.</p>
+          </article>
+        </li>
+        <li class="itinerario__stop">
+          <time class="itinerario__time" datetime="16:30">16:30</time>
+          <div class="itinerario__stop-marker" aria-hidden="true"></div>
+          <article class="itinerario__stop-content">
+            <p class="itinerario__stop-type">Final</p>
+            <h3 class="itinerario__stop-title">Concentración y entrega de recuerdos</h3>
+            <p class="itinerario__stop-text">Llegada al recinto principal, cierre del recorrido y despedida de participantes.</p>
+          </article>
+        </li>
+      </ol>
+    </section>
+
+    <section class="itinerario__route" aria-labelledby="ruta-titulo">
+      <div class="itinerario__section-heading">
+        <h2 class="itinerario__section-title" id="ruta-titulo">Mapa de etapas</h2>
+        <p class="itinerario__section-note">Recorrido ilustrativo · 86 km</p>
+      </div>
+
+      <div class="itinerario__map">
+        <iframe
+          class="itinerario__map-frame"
+          src="https://www.google.com/maps?saddr=Madrid,+España&daddr=Segovia,+España&waypoints=Miraflores+de+la+Sierra,+España|Rascafría,+España&output=embed"
+          title="Ruta Classic Motor desde Madrid hasta Segovia pasando por Miraflores de la Sierra y Rascafría"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen
+        ></iframe>
+      </div>
+
+      <dl class="itinerario__facts">
+        <div><dt>Distancia</dt><dd>86 km</dd></div>
+        <div><dt>Etapas</dt><dd>5</dd></div>
+        <div><dt>Ritmo</dt><dd>Turismo</dd></div>
+      </dl>
+    </section>
+  </div>
 </section>
