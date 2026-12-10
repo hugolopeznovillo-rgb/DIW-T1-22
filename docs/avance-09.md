@@ -20,12 +20,14 @@ no se han creado commits vacíos para repetirlos.
 - [x] 08 JSON local, modelo TypeScript y servicio HTTP para cargar vehículos.
 - [x] 09 Selección de destacados en inicio mediante tarjetas standalone reutilizables.
 
-La estructura existente se mantiene. Se añaden únicamente:
+La interfaz se organiza bajo `src/app/componentes/`, con HTML, SCSS y TypeScript
+juntos por componente. `src/app/core/` conserva modelos y servicios. Los archivos
+de la tarea 09 son:
 
 - `src/app/core/models/vehiculo.ts`: contrato de los datos.
 - `src/app/core/services/vehiculos.ts`: lectura del JSON con `HttpClient`.
-- `src/app/shared/vehicle-card/`: tarjeta reutilizable.
-- `src/app/pages/inicio/inicio.scss`: estilos propios de inicio.
+- `src/app/componentes/shared/vehicle-card/`: tarjeta reutilizable.
+- `src/app/componentes/pages/inicio/`: vista de inicio y estilos propios.
 - `src/styles/_buttons.scss` y `_cards.scss`: estilos base compartidos.
 - Fotografías locales y sus créditos en `public/images/`.
 

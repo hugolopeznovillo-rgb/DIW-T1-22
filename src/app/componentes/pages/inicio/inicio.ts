@@ -2,8 +2,8 @@ import { AsyncPipe } from '@angular/common';
 import { Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { catchError, map, of, startWith } from 'rxjs';
-import { Vehiculo } from '../../core/models/vehiculo';
-import { VehiculosService } from '../../core/services/vehiculos';
+import { Vehiculo } from '../../../core/models/vehiculo';
+import { VehiculosService } from '../../../core/services/vehiculos';
 import { VehicleCard } from '../../shared/vehicle-card/vehicle-card';
 
 interface EstadoDestacados {

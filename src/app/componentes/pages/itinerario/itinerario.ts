@@ -4,5 +4,6 @@ import { Component } from '@angular/core';
   selector: 'app-itinerario',
   standalone: true,
   templateUrl: './itinerario.html',
+  styleUrl: './itinerario.scss',
 })
 export class Itinerario {}

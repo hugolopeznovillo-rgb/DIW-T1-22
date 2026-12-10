@@ -1,5 +1,5 @@
 import { Component, input } from '@angular/core';
-import { Vehiculo } from '../../core/models/vehiculo';
+import { Vehiculo } from '../../../core/models/vehiculo';
 
 @Component({
   selector: 'app-vehicle-card',

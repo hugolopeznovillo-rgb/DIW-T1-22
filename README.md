@@ -1,59 +1,93 @@
-# ClassicMotor
+# Classic Motor Club
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+Frontend para el **I Rally & Concentración Histórica Classic Motor**, realizado
+como proyecto de evaluación de DIW. La aplicación está construida con Angular
+standalone y estilos SCSS propios.
 
-## Development server
+## Repositorio y despliegue
 
-To start a local development server, run:
+- Repositorio: [DIW-T1-22 en GitHub](https://github.com/hugolopeznovillo-rgb/DIW-T1-22).
+- Despliegue público: pendiente de publicación.
 
-```bash
-ng serve
-```
+## Requisitos
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- Node.js y npm compatibles con la versión de Angular del proyecto.
+- Dependencias instaladas con `npm install`.
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Desarrollo
 
 ```bash
-ng generate --help
+npm start
 ```
 
-## Building
+La aplicación se sirve en `http://localhost:4200/`.
 
-To build the project run:
+Para generar la compilación de producción:
 
 ```bash
-ng build
+npm run build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+## Organización
 
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
+```text
+src/
+├── app/
+│   ├── componentes/
+│   │   ├── pages/                 # Una carpeta por vista/ruta
+│   │   └── shared/                # Elementos visuales reutilizados
+│   ├── core/
+│   │   ├── models/                # Contratos de los datos del dominio
+│   │   └── services/              # Acceso compartido a datos y APIs
+│   ├── app.config.ts              # Proveedores globales, router y HTTP
+│   ├── app.routes.ts              # Definición de las rutas
+│   ├── app.html / app.scss / app.ts # Estructura raíz de la aplicación
+│   └── ...
+├── styles/                        # Parciales SCSS, tokens, botones y tarjetas
+├── index.html                     # Documento HTML y metadatos
+├── main.ts                        # Arranque de Angular
+└── styles.scss                    # Estilos globales
+public/
+├── data/vehiculos.json            # Datos locales que consume el servicio
+└── images/                        # Imágenes y sus créditos
 ```
 
-## Running end-to-end tests
+Cada componente dentro de `src/app/componentes/` agrupa su plantilla `.html`,
+sus estilos `.scss` y su clase `.ts` en la misma carpeta. Las páginas están
+separadas de los elementos compartidos. El componente raíz `app` conserva su
+trío de archivos en `src/app/` porque monta la cabecera, el pie y la vista de la
+ruta activa.
 
-For end-to-end (e2e) testing, run:
+`src/app/core/` es la capa de lógica y datos compartidos por distintas vistas;
+no contiene interfaz. En este proyecto, `models/vehiculo.ts` define el contrato
+de cada vehículo (identificador, datos técnicos e información de las imágenes),
+y `services/vehiculos.ts` encapsula la petición HTTP al JSON local. Así las
+pantallas y tarjetas consumen un tipo y un servicio comunes sin duplicar la
+forma de los datos ni la URL de acceso. Cuando el proyecto crezca, la lógica
+global y reutilizable puede añadirse aquí; la lógica exclusiva de una pantalla
+se queda junto a esa pantalla.
 
-```bash
-ng e2e
-```
+## Requisitos de la evaluación
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+La estructura prepara las cinco secciones solicitadas: Inicio, Catálogo,
+Itinerario, Inscripción y Guía de estilo (`/guia-estilo`). El trabajo final
+también debe cubrir filtros del catálogo con Signals, consumo del JSON,
+formulario validado, mapas, diseño responsive a 375, 768 y 1440 px, HTML
+semántico, BEM, foco visible y publicación pública. Consulta
+[`docs/requisitos.md`](docs/requisitos.md) para el desglose del enunciado y
+[`docs/avance-09.md`](docs/avance-09.md) para el estado funcional documentado.
 
-## Additional Resources
+## Herramientas e IA
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Se utiliza Angular CLI para la estructura y compilación, y SCSS para los estilos.
+Codex ha asistido en la organización del código y en cambios de estilos y
+componentes; las validaciones técnicas se documentan en el avance del proyecto.
+El alumno revisa y debe poder explicar y modificar el código entregado.
+
+> El alumno debe ser capaz de explicar y modificar en directo cualquier parte de su código; lo que no sepa explicar no se considerará de su autoría.
+
+## Entrega
+
+El ZIP final debe llamarse `DIW-T1-22.zip`, incluir el código fuente y la carpeta
+`.git`, y excluir `node_modules`. Añade el enlace de despliegue público a este
+README cuando la publicación esté lista.
