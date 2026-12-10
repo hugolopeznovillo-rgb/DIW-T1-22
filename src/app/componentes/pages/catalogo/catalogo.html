@@ -1,4 +1,63 @@
-<section class="page" aria-labelledby="catalogo-titulo">
-  <h1 class="page__title" id="catalogo-titulo">Catálogo de vehículos</h1>
-  <p class="page__description">Próximamente: vehículos participantes, filtros y fichas técnicas.</p>
+<section class="catalogo" aria-labelledby="catalogo-titulo">
+  <header class="catalogo__header">
+    <p class="catalogo__eyebrow">Colección Classic Motor</p>
+    <h1 class="catalogo__title" id="catalogo-titulo">Catálogo de vehículos</h1>
+    <p class="catalogo__description">Explora los modelos históricos por nombre, categoría y año.</p>
+  </header>
+
+  <div class="catalogo__toolbar" aria-label="Filtros del catálogo">
+    <label class="catalogo__field catalogo__field--search">
+      <span class="catalogo__label">Buscar</span>
+      <input class="catalogo__control" type="search" value="{{ busqueda() }}" placeholder="Marca o modelo" (input)="actualizarBusqueda($event)">
+    </label>
+
+    <label class="catalogo__field">
+      <span class="catalogo__label">Categoría</span>
+      <select class="catalogo__control" [value]="categoria()" (change)="actualizarCategoria($event)">
+        @for (opcion of categorias(); track opcion) {
+          <option [value]="opcion">{{ opcion }}</option>
+        }
+      </select>
+    </label>
+
+    <label class="catalogo__field">
+      <span class="catalogo__label">Año</span>
+      <select class="catalogo__control" [value]="anio()" (change)="actualizarAnio($event)">
+        @for (opcion of anios(); track opcion) {
+          <option [value]="opcion">{{ opcion }}</option>
+        }
+      </select>
+    </label>
+
+    <label class="catalogo__field">
+      <span class="catalogo__label">Ordenar por</span>
+      <select class="catalogo__control" [value]="orden()" (change)="actualizarOrden($event)">
+        <option value="nombre">Nombre</option>
+        <option value="anio">Año más reciente</option>
+        <option value="potencia">Mayor potencia</option>
+      </select>
+    </label>
+
+    <button class="button button--secondary catalogo__clear" type="button" (click)="limpiarFiltros()">Limpiar</button>
+  </div>
+
+  <div class="catalogo__summary" aria-live="polite">
+    <p class="catalogo__count">{{ filtrados().length }} {{ filtrados().length === 1 ? 'vehículo' : 'vehículos' }}</p>
+  </div>
+
+  @if (vehiculos().length === 0) {
+    <p class="catalogo__status" role="status">No se han podido cargar los vehículos.</p>
+  } @else if (filtrados().length === 0) {
+    <div class="catalogo__empty">
+      <p class="catalogo__empty-title">No hay coincidencias</p>
+      <p class="catalogo__empty-text">Prueba con otra búsqueda o restablece los filtros.</p>
+      <button class="button" type="button" (click)="limpiarFiltros()">Restablecer filtros</button>
+    </div>
+  } @else {
+    <div class="catalogo__grid">
+      @for (vehiculo of filtrados(); track vehiculo.id) {
+        <app-vehicle-card [vehiculo]="vehiculo" />
+      }
+    </div>
+  }
 </section>

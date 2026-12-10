@@ -1,5 +1,11 @@
 <article class="card">
-  <img class="card__image" [src]="vehiculo().imagen" [alt]="vehiculo().alt" width="900" height="600" loading="lazy">
+  <a class="card__media" routerLink="/catalogo" [queryParams]="{ buscar: vehiculo().nombre }" [attr.aria-label]="'Ver ' + vehiculo().nombre + ' en el catálogo'">
+    <img class="card__image" [src]="vehiculo().imagen" [alt]="vehiculo().alt" width="900" height="600" loading="lazy">
+    <span class="card__overlay">
+      <span class="card__overlay-meta">{{ vehiculo().anio }} · {{ vehiculo().potencia }} CV</span>
+      <span class="card__overlay-action">Ver en catálogo ↗</span>
+    </span>
+  </a>
   <div class="card__body">
     <p class="card__eyebrow">{{ vehiculo().categoria }} · {{ vehiculo().anio }}</p>
     <h3 class="card__title">{{ vehiculo().nombre }}</h3>

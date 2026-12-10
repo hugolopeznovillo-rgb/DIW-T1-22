@@ -1,1 +1,223 @@
-// Estilos propios de la guía de estilo.
+@use '../../../../styles/variables' as v;
+
+:host {
+  display: block;
+}
+
+.guia {
+  padding-block: v.$space-lg;
+}
+
+.guia__header {
+  max-width: 42rem;
+  margin-bottom: v.$space-xl;
+}
+
+.guia__eyebrow {
+  margin: 0 0 v.$space-sm;
+  color: v.$color-leather;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.guia__title {
+  margin: 0 0 v.$space-sm;
+  color: v.$color-primary;
+  font-size: 2rem;
+  font-weight: normal;
+}
+
+.guia__description {
+  margin: 0;
+  color: v.$color-muted;
+}
+
+.guia__section {
+  margin-block: v.$space-xl;
+}
+
+.guia__section-title {
+  margin: 0 0 v.$space-md;
+  padding-bottom: v.$space-sm;
+  border-bottom: 1px solid v.$color-border;
+  color: v.$color-primary;
+  font-size: 1.5rem;
+}
+
+.guia__palette {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: v.$space-sm;
+}
+
+.guia__swatch {
+  display: flex;
+  min-height: 8rem;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: v.$space-md;
+  border: 1px solid v.$color-border;
+  font-size: 0.75rem;
+}
+
+.guia__swatch code {
+  font-family: monospace;
+}
+
+.guia__swatch--primary {
+  background: v.$color-primary;
+  color: v.$color-on-primary;
+}
+
+.guia__swatch--dark {
+  background: v.$color-primary-dark;
+  color: v.$color-on-primary;
+}
+
+.guia__swatch--leather {
+  background: v.$color-leather;
+  color: v.$color-on-primary;
+}
+
+.guia__swatch--accent {
+  background: v.$color-accent;
+  color: v.$color-on-primary;
+}
+
+.guia__swatch--background,
+.guia__swatch--surface {
+  background: v.$color-background;
+  color: v.$color-text;
+}
+
+.guia__swatch--surface {
+  background: v.$color-surface;
+}
+
+.guia__type-sample {
+  max-width: 48rem;
+  margin-bottom: v.$space-lg;
+  padding: v.$space-lg;
+  border-left: 4px solid v.$color-leather;
+  background: v.$color-surface;
+}
+
+.guia__type-kicker {
+  margin: 0 0 v.$space-md;
+  color: v.$color-leather;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.guia__type-display {
+  max-width: 12ch;
+  margin: 0;
+  color: v.$color-primary;
+  font-size: clamp(2rem, 6vw, 4rem);
+  font-weight: normal;
+}
+
+.guia__type-scale {
+  display: grid;
+  gap: v.$space-md;
+}
+
+.guia__type-scale > div {
+  padding-bottom: v.$space-md;
+  border-bottom: 1px solid v.$color-border;
+}
+
+.guia__type-scale span,
+.guia__scale span {
+  display: block;
+  margin-bottom: v.$space-sm;
+  color: v.$color-muted;
+  font-size: 0.6875rem;
+  text-transform: uppercase;
+}
+
+.guia__heading-one,
+.guia__heading-two,
+.guia__body {
+  margin: 0;
+  color: v.$color-primary;
+}
+
+.guia__heading-one {
+  font-size: 2.5rem;
+}
+
+.guia__heading-two {
+  font-size: 2rem;
+}
+
+.guia__body {
+  max-width: 42rem;
+  color: v.$color-text;
+  font-family: v.$font-body;
+  font-size: 1rem;
+}
+
+.guia__scale {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: v.$space-md;
+}
+
+.guia__space {
+  display: block;
+  height: 1.5rem;
+  background: v.$color-primary;
+}
+
+.guia__space--xs { width: v.$space-xs; }
+.guia__space--sm { width: v.$space-sm; }
+.guia__space--md { width: v.$space-md; }
+.guia__space--lg { width: v.$space-lg; }
+.guia__space--xl { width: v.$space-xl; }
+
+.guia__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: v.$space-md;
+}
+
+.guia__card {
+  max-width: 22rem;
+}
+
+.guia__card-image {
+  aspect-ratio: 3 / 2;
+  background:
+    linear-gradient(135deg, rgb(18 60 47 / 90%), rgb(121 84 56 / 75%)),
+    v.$color-chrome;
+}
+
+@media (min-width: 375px) {
+  .guia__title {
+    font-size: 2.25rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .guia__palette {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .guia__type-scale {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .guia__scale {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1440px) {
+  .guia__title {
+    font-size: 3rem;
+  }
+}

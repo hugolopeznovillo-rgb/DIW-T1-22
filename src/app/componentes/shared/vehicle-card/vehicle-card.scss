@@ -1,8 +1,59 @@
-@use '../../../styles/variables' as v;
+@use '../../../../styles/variables' as v;
 
 :host {
   display: block;
   min-width: 0;
+}
+
+.card__media {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  color: v.$color-on-primary;
+  text-decoration: none;
+}
+
+.card__overlay {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: v.$space-sm;
+  padding: v.$space-sm v.$space-md;
+  background: rgb(9 41 31 / 82%);
+  font-size: 0.6875rem;
+  transform: translateY(100%);
+  transition: transform 180ms ease;
+}
+
+@media (hover: none) {
+  .card__overlay {
+    transform: translateY(0);
+  }
+}
+
+.card__overlay-meta {
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.card__overlay-action {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.card__media:hover .card__overlay,
+.card__media:focus-visible .card__overlay {
+  transform: translateY(0);
+}
+
+.card__media:focus-visible {
+  outline: 3px solid v.$color-accent;
+  outline-offset: -3px;
 }
 
 .card__credit {

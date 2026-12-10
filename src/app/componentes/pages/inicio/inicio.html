@@ -1,17 +1,4 @@
 <section class="hero" aria-labelledby="inicio-titulo">
-  <div class="hero__content">
-    <p class="hero__eyebrow">Classic Motor Club · Primera edición</p>
-    <h1 class="hero__title" id="inicio-titulo">
-      <span class="hero__event">I Rally &amp; Concentración Histórica</span>
-      <span class="hero__accent">Classic Motor</span>
-    </h1>
-    <p class="hero__description">La pasión por los clásicos vuelve a la carretera. Un encuentro para disfrutar del motor, compartir historias y celebrar los automóviles de época.</p>
-    <a class="button hero__button" routerLink="/itinerario">
-      <span>Descubrir el programa</span>
-      <span aria-hidden="true">↗</span>
-    </a>
-    <p class="hero__note">Fecha y punto de encuentro pendientes de confirmación.</p>
-  </div>
   <figure class="hero__figure">
     <img class="hero__image" src="images/ferrari-250-gt-swb.jpg" alt="Ferrari 250 GT SWB Berlinetta rojo fotografiado en un encuentro de automóviles clásicos" width="1800" height="1092" fetchpriority="high">
     <figcaption class="hero__caption">
@@ -22,6 +9,26 @@
       </span>
     </figcaption>
   </figure>
+
+  <div class="hero__shade" aria-hidden="true"></div>
+
+  <div class="hero__content">
+    <p class="hero__eyebrow">Classic Motor Club · Primera edición</p>
+    <h1 class="hero__title" id="inicio-titulo">
+      <span class="hero__event">I Rally &amp; Concentración Histórica</span>
+      <span class="hero__accent">Classic Motor</span>
+    </h1>
+    <p class="hero__description">La pasión por los clásicos vuelve a la carretera. Un encuentro para disfrutar del motor, compartir historias y celebrar los automóviles de época.</p>
+    <div class="hero__actions">
+      <a class="button hero__button" routerLink="/itinerario">
+        <span>Descubrir el programa</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+      <a class="hero__secondary" routerLink="/catalogo">Ver vehículos</a>
+    </div>
+    <p class="hero__note">Fecha y punto de encuentro pendientes de confirmación.</p>
+  </div>
+
 </section>
 
 <section class="featured" aria-labelledby="destacados-titulo">

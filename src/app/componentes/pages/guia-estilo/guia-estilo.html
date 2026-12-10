@@ -1,4 +1,64 @@
-<section class="page" aria-labelledby="guia-estilo-titulo">
-  <h1 class="page__title" id="guia-estilo-titulo">Guía de estilo</h1>
-  <p class="page__description">Próximamente: paleta cromática, tipografía, estados de botones y componentes base.</p>
+<section class="guia" aria-labelledby="guia-estilo-titulo">
+  <header class="guia__header">
+    <p class="guia__eyebrow">Sistema visual</p>
+    <h1 class="guia__title" id="guia-estilo-titulo">Guía de estilo</h1>
+    <p class="guia__description">Tokens, tipografía y componentes base utilizados en Classic Motor Club.</p>
+  </header>
+
+  <section class="guia__section" aria-labelledby="paleta-titulo">
+    <h2 class="guia__section-title" id="paleta-titulo">Paleta cromática</h2>
+    <div class="guia__palette">
+      <div class="guia__swatch guia__swatch--primary"><span>Primario</span><code>#123C2F</code></div>
+      <div class="guia__swatch guia__swatch--dark"><span>Primario oscuro</span><code>#0B291F</code></div>
+      <div class="guia__swatch guia__swatch--leather"><span>Cuero</span><code>#795438</code></div>
+      <div class="guia__swatch guia__swatch--accent"><span>Acento</span><code>#A97941</code></div>
+      <div class="guia__swatch guia__swatch--background"><span>Papel</span><code>#FAF7F2</code></div>
+      <div class="guia__swatch guia__swatch--surface"><span>Superficie</span><code>#FFFFFF</code></div>
+    </div>
+  </section>
+
+  <section class="guia__section" aria-labelledby="tipografia-titulo">
+    <h2 class="guia__section-title" id="tipografia-titulo">Jerarquía tipográfica</h2>
+    <div class="guia__type-sample">
+      <p class="guia__type-kicker">Espacio de encabezado · Georgia</p>
+      <h3 class="guia__type-display">I Rally &amp; Concentración Histórica</h3>
+    </div>
+    <div class="guia__type-scale">
+      <div><span>H1 / 40 px</span><h3 class="guia__heading-one">Título principal</h3></div>
+      <div><span>H2 / 32 px</span><h3 class="guia__heading-two">Título de sección</h3></div>
+      <div><span>Cuerpo / 16 px</span><p class="guia__body">Texto legible para descripciones, relatos e información técnica.</p></div>
+    </div>
+  </section>
+
+  <section class="guia__section" aria-labelledby="espaciado-titulo">
+    <h2 class="guia__section-title" id="espaciado-titulo">Espaciado y radii</h2>
+    <div class="guia__scale">
+      <div><span>XS · 4 px</span><i class="guia__space guia__space--xs"></i></div>
+      <div><span>SM · 8 px</span><i class="guia__space guia__space--sm"></i></div>
+      <div><span>MD · 16 px</span><i class="guia__space guia__space--md"></i></div>
+      <div><span>LG · 32 px</span><i class="guia__space guia__space--lg"></i></div>
+      <div><span>XL · 48 px</span><i class="guia__space guia__space--xl"></i></div>
+    </div>
+  </section>
+
+  <section class="guia__section" aria-labelledby="botones-titulo">
+    <h2 class="guia__section-title" id="botones-titulo">Botones y estados</h2>
+    <div class="guia__buttons">
+      <button class="button" type="button">Primario</button>
+      <button class="button button--secondary" type="button">Secundario</button>
+      <button class="button" type="button" disabled>Deshabilitado</button>
+    </div>
+  </section>
+
+  <section class="guia__section" aria-labelledby="componentes-titulo">
+    <h2 class="guia__section-title" id="componentes-titulo">Componente base</h2>
+    <article class="card guia__card">
+      <div class="guia__card-image" aria-hidden="true"></div>
+      <div class="card__body">
+        <p class="card__eyebrow">Coupé deportivo · 1965</p>
+        <h3 class="card__title">Ejemplo de vehículo</h3>
+        <p class="card__description">106 CV · 1965</p>
+      </div>
+    </article>
+  </section>
 </section>
