@@ -43,8 +43,5 @@ __screenshots__/
 .DS_Store
 Thumbs.db
 
-# Herramientas temporales de trabajo
-/.codex-tmp/
-
 # Enunciado original conservado localmente
 /Proyecto evaluación Navidad 2627 - Enunciado.pdf
